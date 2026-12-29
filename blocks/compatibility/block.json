@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lunonis-widgets/compatibility",
+	"title": "Compatibility",
+	"category": "widgets",
+	"icon": "heart",
+	"description": "Visitors enter two birthdays and see how well the two birth charts match.",
+	"keywords": [
+		"compatibility",
+		"love",
+		"synastry"
+	],
+	"textdomain": "lunonis-widgets",
+	"attributes": {
+		"lang": {
+			"type": "string",
+			"default": "auto"
+		},
+		"size": {
+			"type": "string",
+			"default": "small",
+			"enum": [
+				"small",
+				"wide"
+			]
+		},
+		"theme": {
+			"type": "string",
+			"default": "light",
+			"enum": [
+				"light",
+				"dark"
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": false
+	},
+	"editorScript": "lunonis-widgets-editor"
+}

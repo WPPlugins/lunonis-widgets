@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "lunonis-widgets/birth-chart",
+	"title": "Birth Chart",
+	"category": "widgets",
+	"icon": "chart-pie",
+	"description": "Visitors enter a birth date and see their Sun and Moon signs.",
+	"keywords": [
+		"birth chart",
+		"zodiac",
+		"astrology"
+	],
+	"textdomain": "lunonis-widgets",
+	"attributes": {
+		"lang": {
+			"type": "string",
+			"default": "auto"
+		},
+		"size": {
+			"type": "string",
+			"default": "small",
+			"enum": [
+				"small",
+				"wide"
+			]
+		},
+		"theme": {
+			"type": "string",
+			"default": "light",
+			"enum": [
+				"light",
+				"dark"
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": false
+	},
+	"editorScript": "lunonis-widgets-editor"
+}
